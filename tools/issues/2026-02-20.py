@@ -149,3 +149,24 @@ freelancers at $1 of human labor per $0.03 of AI spend.
                  "from the server rack."},
     ],
 }
+
+# Source-supported December 6 reporting enriches entities owned by this spec.
+_dec06_updates = [('organizations',
+  'california',
+  {'relations': ['https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-california-human'],
+   'sources': [{'id': 'iml-2026-12-06',
+                'resource': 'https://theinnermostloop.substack.com/p/welcome-to-december-6-2026',
+                'title': 'Welcome to December 6, 2026',
+                'author': 'human:alex-wissner-gross',
+                'last_modified': '2026-12-06'},
+               {'resource': 'https://calmatters.digitaldemocracy.org/bills/b-29278',
+                'title': 'Source linked by the December 6 newsletter'}]})]
+for _collection, _id, _update in _dec06_updates:
+    for _entity in SPEC[_collection]:
+        if _entity['id'] == _id:
+            for _relation in _update['relations']:
+                if _relation not in _entity.setdefault('relatedTo', []):
+                    _entity['relatedTo'].append(_relation)
+            for _source in _update['sources']:
+                if _source not in _entity.setdefault('sources', []):
+                    _entity['sources'].append(_source)

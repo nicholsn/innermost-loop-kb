@@ -8,8 +8,16 @@ sameAs:
   - http://www.wikidata.org/entity/Q317521
 tags:
   - "executive"
+relatedTo:
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-crypto-rumors-denial
 sources:
   - { id: iml-2026-02-18, resource: https://theinnermostloop.substack.com/p/welcome-to-february-18-2026, title: "Welcome to February 18, 2026", author: human:alex-wissner-gross, last_modified: "2026-02-18" }
+  - { id: iml-2026-12-06, resource: https://theinnermostloop.substack.com/p/welcome-to-december-6-2026, title: "Welcome to December 6, 2026", author: human:alex-wissner-gross, last_modified: "2026-12-06" }
+  - { resource: https://x.com/elonmusk/status/2127095392907248028, title: Source linked by the December 6 newsletter }
+  - { resource: https://officechai.com/ai/martin-shkreli-claims-openai-has-disclosed-a-pbqp-result-to-us-intelligence-says-p-256-curve-has-a-practical-break/, title: Source linked by the December 6 newsletter }
+  - { resource: https://x.com/markchen90/status/2129031526772101431, title: Source linked by the December 6 newsletter }
+  - { resource: https://x.com/yuchenj_uw/status/2128375726588256360, title: Source linked by the December 6 newsletter }
+  - { resource: https://x.com/rrwilliams/status/2128571861743149357, title: Source linked by the December 6 newsletter }
 ---
 
 Elon Musk is the corpus's most-quoted individual on xAI's Grok models, Tesla's robots and vehicles, and SpaceX. In this cluster he supplies the [claim that Grok 4.2 learns continuously and will improve every week](/developments/2026-02-18-sonnet-46-beats-opus.md), promising recursive intelligence growth, having earlier [declared that we have entered the Singularity](/developments/2026-01-04-musk-enters-the-singularity.md).

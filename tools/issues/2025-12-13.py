@@ -325,3 +325,46 @@ It closes on **the Solar System finally has a business model**.
                  "another planet."},
     ],
 }
+
+# Source-supported December 6 reporting enriches entities owned by this spec.
+_dec06_updates = [('organizations',
+  'china',
+  {'relations': ['https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-military-human-loop',
+                 'https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-chip-curbs',
+                 'https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-robot-export',
+                 'https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-robot-affection',
+                 'https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-space-weapon'],
+   'sources': [{'id': 'iml-2026-12-06',
+                'resource': 'https://theinnermostloop.substack.com/p/welcome-to-december-6-2026',
+                'title': 'Welcome to December 6, 2026',
+                'author': 'human:alex-wissner-gross',
+                'last_modified': '2026-12-06'},
+               {'resource': 'https://www.reuters.com/world/china/trump-xi-agreed-that-military-ai-decisions-should-involve-humans-bessent-says-2026-11-20/',
+                'title': 'Source linked by the December 6 newsletter'},
+               {'resource': 'https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26/',
+                'title': 'Source linked by the December 6 newsletter'},
+               {'resource': 'https://www.bloomberg.com/news/articles/2026-11-30/china-curbs-some-humanoid-robot-exports-over-security-concerns',
+                'title': 'Source linked by the December 6 newsletter'},
+               {'resource': 'https://www.bbc.com/news/articles/ckpdwyxg0nn7o',
+                'title': 'Source linked by the December 6 newsletter'},
+               {'resource': 'https://www.reuters.com/business/media-telecom/china-tested-new-space-weapon-orbit-october-sources-say-2026-12-01/',
+                'title': 'Source linked by the December 6 newsletter'}]}),
+ ('organizations',
+  'nsf',
+  {'relations': ['https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-accelerated-phds'],
+   'sources': [{'id': 'iml-2026-12-06',
+                'resource': 'https://theinnermostloop.substack.com/p/welcome-to-december-6-2026',
+                'title': 'Welcome to December 6, 2026',
+                'author': 'human:alex-wissner-gross',
+                'last_modified': '2026-12-06'},
+               {'resource': 'https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd/nsf27-503/solicitation',
+                'title': 'Source linked by the December 6 newsletter'}]})]
+for _collection, _id, _update in _dec06_updates:
+    for _entity in SPEC[_collection]:
+        if _entity['id'] == _id:
+            for _relation in _update['relations']:
+                if _relation not in _entity.setdefault('relatedTo', []):
+                    _entity['relatedTo'].append(_relation)
+            for _source in _update['sources']:
+                if _source not in _entity.setdefault('sources', []):
+                    _entity['sources'].append(_source)

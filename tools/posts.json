@@ -1,7 +1,7 @@
 {
   "source": "https://theinnermostloop.substack.com/sitemap.xml",
-  "total": 260,
-  "dailies": 227,
+  "total": 261,
+  "dailies": 228,
   "features": 33,
   "posts": [
     {
@@ -1562,6 +1562,12 @@
       "date": "2026-11-27",
       "slug": "welcome-to-november-27-2026",
       "url": "https://theinnermostloop.substack.com/p/welcome-to-november-27-2026",
+      "kind": "daily"
+    },
+    {
+      "date": "2026-12-06",
+      "slug": "welcome-to-december-6-2026",
+      "url": "https://theinnermostloop.substack.com/p/welcome-to-december-6-2026",
       "kind": "daily"
     }
   ]

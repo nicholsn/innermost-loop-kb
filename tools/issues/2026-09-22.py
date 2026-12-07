@@ -1162,3 +1162,32 @@ for _entity in SPEC['people']:
     if _entity["id"] == 'jensen-huang':
         _entity.setdefault('relatedTo', []).extend(['https://nicholsn.github.io/innermost-loop-kb/developments/2026-11-27-huang-return'])
         _entity.setdefault('sources', []).extend([{'resource': 'https://theinnermostloop.substack.com/p/welcome-to-november-27-2026', 'title': 'Welcome to November 27, 2026', 'author': 'human:alex-wissner-gross', 'last_modified': '2026-11-27'}, {'resource': 'https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director', 'title': 'Source linked by the November 27 newsletter'}])
+
+# Source-supported December 6 reporting enriches entities owned by this spec.
+_dec06_updates = [('people',
+  'jensen-huang',
+  {'relations': ['https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-huang-testimony'],
+   'sources': [{'id': 'iml-2026-12-06',
+                'resource': 'https://theinnermostloop.substack.com/p/welcome-to-december-6-2026',
+                'title': 'Welcome to December 6, 2026',
+                'author': 'human:alex-wissner-gross',
+                'last_modified': '2026-12-06'},
+               {'resource': 'https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china',
+                'title': 'Source linked by the December 6 newsletter'},
+               {'resource': 'https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html',
+                'title': 'Source linked by the December 6 newsletter'},
+               {'resource': 'https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031',
+                'title': 'Source linked by the December 6 newsletter'},
+               {'resource': 'https://www.youtube.com/live/KHXsEA4Pg18',
+                'title': 'Source linked by the December 6 newsletter'},
+               {'resource': 'https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html',
+                'title': 'Source linked by the December 6 newsletter'}]})]
+for _collection, _id, _update in _dec06_updates:
+    for _entity in SPEC[_collection]:
+        if _entity['id'] == _id:
+            for _relation in _update['relations']:
+                if _relation not in _entity.setdefault('relatedTo', []):
+                    _entity['relatedTo'].append(_relation)
+            for _source in _update['sources']:
+                if _source not in _entity.setdefault('sources', []):
+                    _entity['sources'].append(_source)
