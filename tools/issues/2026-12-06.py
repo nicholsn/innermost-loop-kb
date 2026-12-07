@@ -1701,7 +1701,6 @@ SPEC = {'issue': {'date': '2026-12-06',
                    'description': 'Groktimus reportedly plays Diablo IV, with Elon Musk proposing '
                                   'to join it in future play.',
                    'domain': 'agents',
-                   'actor': ['xai'],
                    'about': ['https://nicholsn.github.io/innermost-loop-kb/systems/groktimus'],
                    'evidences': ['agency-is-solved'],
                    'tags': ['reported-claim', 'agents'],
@@ -3924,27 +3923,6 @@ SPEC = {'issue': {'date': '2026-12-06',
                       'independently verified.',
               'modality': 'gameplay',
               'relatedTo': ['https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-groktimus-game']},
-             {'id': 'claude-fable-5-2',
-              'type': 'AISystem',
-              'title': 'Claude Fable 5.2',
-              'description': 'Claude version used in a cited comparison with an internal Anthropic '
-                             'model; the newsletter reports comparison scores of 179.4 and 186.3 '
-                             'respectively.',
-              'resource': 'https://x.com/dummerspast39/status/2128939669316583796',
-              'author': [{'type': 'Person',
-                          'id': 'https://nicholsn.github.io/innermost-loop-kb/people/alex-wissner-gross',
-                          'name': 'Dr. Alex Wissner-Gross'}],
-              'tags': ['reported-claim'],
-              'sources': [{'resource': 'https://x.com/dummerspast39/status/2128939669316583796',
-                           'title': 'Source linked by the December 6 newsletter'}],
-              'body': 'Claude version used in a cited comparison with an internal Anthropic model; '
-                      'the newsletter reports comparison scores of 179.4 and 186.3 respectively.\n'
-                      '\n'
-                      'Indexed from [Dr. Alex Wissner-Gross’s December 6 '
-                      'newsletter](https://theinnermostloop.substack.com/p/welcome-to-december-6-2026). '
-                      'This is an independent, non-endorsed index; source-reported claims are not '
-                      'independently verified.',
-              'developed_by': ['https://nicholsn.github.io/innermost-loop-kb/organizations/anthropic']},
              {'id': 'muse',
               'type': 'AISystem',
               'title': 'Muse',

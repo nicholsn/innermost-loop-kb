@@ -8,13 +8,10 @@ sameAs:
 tags:
   - "frontier-lab"
 relatedTo:
-  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-groktimus-game
   - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-colossus-power
 sources:
   - { id: iml-2025-12-11, resource: https://theinnermostloop.substack.com/p/welcome-to-december-11-2025, title: "Welcome to December 11, 2025", author: human:alex-wissner-gross, last_modified: "2025-12-11" }
   - { id: iml-2026-12-06, resource: https://theinnermostloop.substack.com/p/welcome-to-december-6-2026, title: "Welcome to December 6, 2026", author: human:alex-wissner-gross, last_modified: "2026-12-06" }
-  - { resource: https://x.com/teslasi/status/2127839462671720813, title: Source linked by the December 6 newsletter }
-  - { resource: https://x.com/elonmusk/status/2127098052616016315, title: Source linked by the December 6 newsletter }
   - { resource: https://x.com/elonmusk/status/2127108500866126131, title: Source linked by the December 6 newsletter }
 ---
 

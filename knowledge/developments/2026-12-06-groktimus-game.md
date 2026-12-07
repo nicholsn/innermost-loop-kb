@@ -5,8 +5,6 @@ claim: "The newsletter reports: Groktimus reportedly plays Diablo IV, with Elon 
 domain: agents
 reported_in:
   - https://nicholsn.github.io/innermost-loop-kb/issues/2026-12-06
-actor:
-  - https://nicholsn.github.io/innermost-loop-kb/organizations/xai
 about:
   - https://nicholsn.github.io/innermost-loop-kb/systems/groktimus
 evidences:
