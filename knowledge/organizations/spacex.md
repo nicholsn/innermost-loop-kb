@@ -7,9 +7,22 @@ sameAs:
   - http://www.wikidata.org/entity/Q193701
 tags:
   - "big-tech"
+relatedTo:
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-kyber-galaxy
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-starmind-power
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-starlink-deorbit
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-tesla-spacex-merger
 sources:
   - { id: iml-2025-12-11, resource: https://theinnermostloop.substack.com/p/welcome-to-december-11-2025, title: "Welcome to December 11, 2025", author: human:alex-wissner-gross, last_modified: "2025-12-11" }
   - { resource: https://theinnermostloop.substack.com/p/welcome-to-october-5-2026, title: "Welcome to October 5, 2026", author: human:alex-wissner-gross, last_modified: "2026-10-05" }
+  - { id: iml-2026-12-06, resource: https://theinnermostloop.substack.com/p/welcome-to-december-6-2026, title: "Welcome to December 6, 2026", author: human:alex-wissner-gross, last_modified: "2026-12-06" }
+  - { resource: https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex, title: Source linked by the December 6 newsletter }
+  - { resource: https://www.bloomberg.com/news/articles/2026-12-01/nvidia-to-tout-space-computers-us-production-at-washington-expo, title: Source linked by the December 6 newsletter }
+  - { resource: https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html, title: Source linked by the December 6 newsletter }
+  - { resource: https://x.com/napoleon__bon/status/2126933413076811900, title: Source linked by the December 6 newsletter }
+  - { resource: https://x.com/starlink/status/2127899959060222013, title: Source linked by the December 6 newsletter }
+  - { resource: https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html, title: Source linked by the December 6 newsletter }
+  - { resource: https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e, title: Source linked by the December 6 newsletter }
 ---
 
 Operates Starlink. It enters the corpus with Musk's plan to [scale Starlink satellites past 100 kW for AI compute](/developments/2025-12-11-starlink-100kw-compute.md), followed two days later by [10,000 satellites by February](/developments/2025-12-13-starlink-10000-satellites.md); it later [files for a million satellites](/developments/2026-02-02-spacex-files-for-a-million-satellites.md) and [acquires xAI](/developments/2026-02-03-spacex-acquires-xai.md), which is how it enters the recursive-self-improvement strand: as parent of the lab whose Grok is reported [improving every few days](/developments/2026-05-17-models-improve-every-few-days.md).

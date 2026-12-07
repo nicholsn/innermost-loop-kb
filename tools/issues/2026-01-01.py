@@ -145,3 +145,34 @@ warning of a 44-GW US shortfall by 2028.
          "domain": "society", "evidences": ["takeoff-declared"]},
     ],
 }
+
+# Source-supported December 6 reporting enriches entities owned by this spec.
+_dec06_updates = [('organizations',
+  'israel',
+  {'relations': ['https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-israel-gpus'],
+   'sources': [{'id': 'iml-2026-12-06',
+                'resource': 'https://theinnermostloop.substack.com/p/welcome-to-december-6-2026',
+                'title': 'Welcome to December 6, 2026',
+                'author': 'human:alex-wissner-gross',
+                'last_modified': '2026-12-06'},
+               {'resource': 'https://www.bloomberg.com/news/articles/2026-11-30/israel-to-install-200-000-nvidia-chips-in-data-centers-by-2030',
+                'title': 'Source linked by the December 6 newsletter'}]}),
+ ('organizations',
+  'neuralink',
+  {'relations': ['https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-blindsight'],
+   'sources': [{'id': 'iml-2026-12-06',
+                'resource': 'https://theinnermostloop.substack.com/p/welcome-to-december-6-2026',
+                'title': 'Welcome to December 6, 2026',
+                'author': 'human:alex-wissner-gross',
+                'last_modified': '2026-12-06'},
+               {'resource': 'https://x.com/teslahype/status/2128203053794775247',
+                'title': 'Source linked by the December 6 newsletter'}]})]
+for _collection, _id, _update in _dec06_updates:
+    for _entity in SPEC[_collection]:
+        if _entity['id'] == _id:
+            for _relation in _update['relations']:
+                if _relation not in _entity.setdefault('relatedTo', []):
+                    _entity['relatedTo'].append(_relation)
+            for _source in _update['sources']:
+                if _source not in _entity.setdefault('sources', []):
+                    _entity['sources'].append(_source)

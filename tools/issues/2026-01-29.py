@@ -160,3 +160,32 @@ for _entity in SPEC['systems']:
     if _entity["id"] == 'alphagenome':
         _entity.setdefault('relatedTo', []).append('https://nicholsn.github.io/innermost-loop-kb/systems/alphagenome-2')
         _entity.setdefault("sources", []).extend([{'resource': 'https://theinnermostloop.substack.com/p/welcome-to-november-12-2026', 'title': 'Welcome to November 12, 2026', 'author': 'human:alex-wissner-gross', 'last_modified': '2026-11-12'}, {'resource': 'https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/', 'title': 'Source linked by the November 12 issue'}])
+
+# Source-supported December 6 reporting enriches entities owned by this spec.
+_dec06_updates = [('organizations',
+  'cloudflare',
+  {'relations': ['https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-pqc-transition'],
+   'sources': [{'id': 'iml-2026-12-06',
+                'resource': 'https://theinnermostloop.substack.com/p/welcome-to-december-6-2026',
+                'title': 'Welcome to December 6, 2026',
+                'author': 'human:alex-wissner-gross',
+                'last_modified': '2026-12-06'},
+               {'resource': 'https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/',
+                'title': 'Source linked by the December 6 newsletter'},
+               {'resource': 'https://www.anthropic.com/news/joint-statement-post-quantum-cryptography',
+                'title': 'Source linked by the December 6 newsletter'},
+               {'resource': 'https://x.com/eastdakota/status/2128329678633287903',
+                'title': 'Source linked by the December 6 newsletter'},
+               {'resource': 'https://x.com/eastdakota/status/2128333858798186982',
+                'title': 'Source linked by the December 6 newsletter'},
+               {'resource': 'https://blog.cloudflare.com/pq-is-still-safe/',
+                'title': 'Source linked by the December 6 newsletter'}]})]
+for _collection, _id, _update in _dec06_updates:
+    for _entity in SPEC[_collection]:
+        if _entity['id'] == _id:
+            for _relation in _update['relations']:
+                if _relation not in _entity.setdefault('relatedTo', []):
+                    _entity['relatedTo'].append(_relation)
+            for _source in _update['sources']:
+                if _source not in _entity.setdefault('sources', []):
+                    _entity['sources'].append(_source)

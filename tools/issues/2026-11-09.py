@@ -2053,3 +2053,24 @@ for _entity in SPEC['facilities']:
     if _entity["id"] == 'starmind':
         _entity.setdefault('relatedTo', []).extend(['https://nicholsn.github.io/innermost-loop-kb/developments/2026-11-27-starmind'])
         _entity.setdefault('sources', []).extend([{'resource': 'https://theinnermostloop.substack.com/p/welcome-to-november-27-2026', 'title': 'Welcome to November 27, 2026', 'author': 'human:alex-wissner-gross', 'last_modified': '2026-11-27'}, {'resource': 'https://x.com/sawyermerritt/status/2125633308595716293', 'title': 'Source linked by the November 27 newsletter'}])
+
+# Source-supported December 6 reporting enriches entities owned by this spec.
+_dec06_updates = [('facilities',
+  'starmind',
+  {'relations': ['https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-starmind-power'],
+   'sources': [{'id': 'iml-2026-12-06',
+                'resource': 'https://theinnermostloop.substack.com/p/welcome-to-december-6-2026',
+                'title': 'Welcome to December 6, 2026',
+                'author': 'human:alex-wissner-gross',
+                'last_modified': '2026-12-06'},
+               {'resource': 'https://x.com/napoleon__bon/status/2126933413076811900',
+                'title': 'Source linked by the December 6 newsletter'}]})]
+for _collection, _id, _update in _dec06_updates:
+    for _entity in SPEC[_collection]:
+        if _entity['id'] == _id:
+            for _relation in _update['relations']:
+                if _relation not in _entity.setdefault('relatedTo', []):
+                    _entity['relatedTo'].append(_relation)
+            for _source in _update['sources']:
+                if _source not in _entity.setdefault('sources', []):
+                    _entity['sources'].append(_source)

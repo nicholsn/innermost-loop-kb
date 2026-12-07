@@ -1112,3 +1112,24 @@ for _entity in SPEC['facilities']:
     if _entity["id"] == 'suncatcher-satellite':
         _entity.setdefault("relatedTo", []).append('https://nicholsn.github.io/innermost-loop-kb/developments/2026-11-20-suncatcher')
         _entity.setdefault("sources", []).extend([{'resource': 'https://theinnermostloop.substack.com/p/welcome-to-november-20-2026', 'title': 'Welcome to November 20, 2026', 'author': 'human:alex-wissner-gross', 'last_modified': '2026-11-20'}, {'resource': 'https://blog.google/innovation-and-ai/models-and-research/google-research/blue-origin-project-suncatcher-partnership/', 'title': 'Source linked by the November 20 issue'}])
+
+# Source-supported December 6 reporting enriches entities owned by this spec.
+_dec06_updates = [('facilities',
+  'colossus-2',
+  {'relations': ['https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-colossus-power'],
+   'sources': [{'id': 'iml-2026-12-06',
+                'resource': 'https://theinnermostloop.substack.com/p/welcome-to-december-6-2026',
+                'title': 'Welcome to December 6, 2026',
+                'author': 'human:alex-wissner-gross',
+                'last_modified': '2026-12-06'},
+               {'resource': 'https://x.com/elonmusk/status/2127108500866126131',
+                'title': 'Source linked by the December 6 newsletter'}]})]
+for _collection, _id, _update in _dec06_updates:
+    for _entity in SPEC[_collection]:
+        if _entity['id'] == _id:
+            for _relation in _update['relations']:
+                if _relation not in _entity.setdefault('relatedTo', []):
+                    _entity['relatedTo'].append(_relation)
+            for _source in _update['sources']:
+                if _source not in _entity.setdefault('sources', []):
+                    _entity['sources'].append(_source)

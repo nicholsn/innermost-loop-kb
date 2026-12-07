@@ -1548,3 +1548,36 @@ SPEC = {'issue': {'date': '2026-09-17',
                     'Recorded from the September 17 newsletter; verification is against that issue.',
             'roleName': 'Chief Technology Officer',
             'memberOf': ['https://nicholsn.github.io/innermost-loop-kb/organizations/war-department']}]}
+
+# Source-supported December 6 reporting enriches entities owned by this spec.
+_dec06_updates = [('people',
+  'scott-aaronson',
+  {'relations': ['https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-galactic-assessment'],
+   'sources': [{'id': 'iml-2026-12-06',
+                'resource': 'https://theinnermostloop.substack.com/p/welcome-to-december-6-2026',
+                'title': 'Welcome to December 6, 2026',
+                'author': 'human:alex-wissner-gross',
+                'last_modified': '2026-12-06'},
+               {'resource': 'https://cirg.org/statements/1/',
+                'title': 'Source linked by the December 6 newsletter'},
+               {'resource': 'https://scottaaronson.blog/?p=10405',
+                'title': 'Source linked by the December 6 newsletter'}]}),
+ ('people',
+  'bernie-sanders',
+  {'relations': ['https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-sanders-emergency'],
+   'sources': [{'id': 'iml-2026-12-06',
+                'resource': 'https://theinnermostloop.substack.com/p/welcome-to-december-6-2026',
+                'title': 'Welcome to December 6, 2026',
+                'author': 'human:alex-wissner-gross',
+                'last_modified': '2026-12-06'},
+               {'resource': 'https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/',
+                'title': 'Source linked by the December 6 newsletter'}]})]
+for _collection, _id, _update in _dec06_updates:
+    for _entity in SPEC[_collection]:
+        if _entity['id'] == _id:
+            for _relation in _update['relations']:
+                if _relation not in _entity.setdefault('relatedTo', []):
+                    _entity['relatedTo'].append(_relation)
+            for _source in _update['sources']:
+                if _source not in _entity.setdefault('sources', []):
+                    _entity['sources'].append(_source)

@@ -1200,3 +1200,34 @@ for _entity in SPEC['systems']:
     if _entity["id"] == 'claude-fable-5-2':
         _entity.setdefault('relatedTo', []).extend(['https://nicholsn.github.io/innermost-loop-kb/developments/2026-11-23-daisy'])
         _entity.setdefault('sources', []).extend([{'resource': 'https://theinnermostloop.substack.com/p/welcome-to-november-23-2026', 'title': 'Welcome to November 23, 2026', 'author': 'human:alex-wissner-gross', 'last_modified': '2026-11-23'}, {'resource': 'https://x.com/chetaslua/status/2124226316753162597/video/1?s=46', 'title': 'Source linked by the November 23 newsletter'}])
+
+# Source-supported December 6 reporting enriches entities owned by this spec.
+_dec06_updates = [('systems',
+  'claude-fable-5-2',
+  {'relations': ['https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-loss-curves'],
+   'sources': [{'id': 'iml-2026-12-06',
+                'resource': 'https://theinnermostloop.substack.com/p/welcome-to-december-6-2026',
+                'title': 'Welcome to December 6, 2026',
+                'author': 'human:alex-wissner-gross',
+                'last_modified': '2026-12-06'},
+               {'resource': 'https://www.anthropic.com/research/measuring-capabilities-pacing-frontier',
+                'title': 'Source linked by the December 6 newsletter'},
+               {'resource': 'https://x.com/longphann_/status/2128968585456615908',
+                'title': 'Source linked by the December 6 newsletter'},
+               {'resource': 'https://x.com/tuxinming/status/2128944852675203098',
+                'title': 'Source linked by the December 6 newsletter'},
+               {'resource': 'https://x.com/dummerspast39/status/2128939669316583796',
+                'title': 'Source linked by the December 6 newsletter'},
+               {'resource': 'https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html',
+                'title': 'Source linked by the December 6 newsletter'},
+               {'resource': 'https://x.com/dwarkesh_sp/status/2128167133951717675',
+                'title': 'Source linked by the December 6 newsletter'}]})]
+for _collection, _id, _update in _dec06_updates:
+    for _entity in SPEC[_collection]:
+        if _entity['id'] == _id:
+            for _relation in _update['relations']:
+                if _relation not in _entity.setdefault('relatedTo', []):
+                    _entity['relatedTo'].append(_relation)
+            for _source in _update['sources']:
+                if _source not in _entity.setdefault('sources', []):
+                    _entity['sources'].append(_source)
