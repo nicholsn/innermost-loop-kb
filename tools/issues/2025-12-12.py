@@ -512,3 +512,37 @@ for _collection, _id, _update in _dec06_updates:
             for _source in _update['sources']:
                 if _source not in _entity.setdefault('sources', []):
                     _entity['sources'].append(_source)
+
+# Source-supported December 7 reporting enriches entities owned by this spec.
+_dec07_updates = [('organizations',
+  'white-house',
+  {'relations': ['https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-crypto-pause',
+                 'https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-tsmc-groundbreaking'],
+   'sources': [{'id': 'iml-2026-12-07',
+                'resource': 'https://theinnermostloop.substack.com/p/welcome-to-december-7-2026',
+                'title': 'Welcome to December 7, 2026',
+                'author': 'human:alex-wissner-gross',
+                'last_modified': '2026-12-07'},
+               {'resource': 'https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models',
+                'title': 'Source linked by the December 7 newsletter'},
+               {'resource': 'https://x.com/whitehouse/status/2129621250704285829',
+                'title': 'Source linked by the December 7 newsletter'}]}),
+ ('organizations',
+  'tsmc',
+  {'relations': ['https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-tsmc-groundbreaking'],
+   'sources': [{'id': 'iml-2026-12-07',
+                'resource': 'https://theinnermostloop.substack.com/p/welcome-to-december-7-2026',
+                'title': 'Welcome to December 7, 2026',
+                'author': 'human:alex-wissner-gross',
+                'last_modified': '2026-12-07'},
+               {'resource': 'https://x.com/whitehouse/status/2129621250704285829',
+                'title': 'Source linked by the December 7 newsletter'}]})]
+for _collection, _id, _update in _dec07_updates:
+    for _entity in SPEC[_collection]:
+        if _entity['id'] == _id:
+            for _relation in _update['relations']:
+                if _relation not in _entity.setdefault('relatedTo', []):
+                    _entity['relatedTo'].append(_relation)
+            for _source in _update['sources']:
+                if _source not in _entity.setdefault('sources', []):
+                    _entity['sources'].append(_source)

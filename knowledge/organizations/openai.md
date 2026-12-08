@@ -23,6 +23,18 @@ relatedTo:
   - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-free-user-cost
   - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-astra-robotics
   - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-openai-foundation
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-altman-outlook
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-pacing-caps
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-crypto-pause
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-dot-coding
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-astra-embeddings
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-openai-response
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-subscription-discounts
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-ad-run-rate
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-advertiser-growth
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-ad-forecast
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-free-user-monetization
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-holiday-model-rumors
 sources:
   - { id: iml-2025-12-11, resource: https://theinnermostloop.substack.com/p/welcome-to-december-11-2025, title: "Welcome to December 11, 2025", author: human:alex-wissner-gross, last_modified: "2025-12-11" }
   - { id: iml-2026-12-06, resource: https://theinnermostloop.substack.com/p/welcome-to-december-6-2026, title: "Welcome to December 6, 2026", author: human:alex-wissner-gross, last_modified: "2026-12-06" }
@@ -48,6 +60,19 @@ sources:
   - { resource: https://x.com/shirleylinx/status/2127609812204540304, title: Source linked by the December 6 newsletter }
   - { resource: https://x.com/withplayground/status/2127556461454651860, title: Source linked by the December 6 newsletter }
   - { resource: https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html, title: Source linked by the December 6 newsletter }
+  - { id: iml-2026-12-07, resource: https://theinnermostloop.substack.com/p/welcome-to-december-7-2026, title: "Welcome to December 7, 2026", author: human:alex-wissner-gross, last_modified: "2026-12-07" }
+  - { resource: https://x.com/BoringBiz_/status/2129689052505153813, title: Source linked by the December 7 newsletter }
+  - { resource: "https://www.youtube.com/watch?v=oXqDllZfe5g", title: Source linked by the December 7 newsletter }
+  - { resource: https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models, title: Source linked by the December 7 newsletter }
+  - { resource: https://echo.ls/dots-cwc/, title: Source linked by the December 7 newsletter }
+  - { resource: https://x.com/jxmnop/status/2129696948122943677, title: Source linked by the December 7 newsletter }
+  - { resource: https://x.com/CPMou2022/status/2129281530170405000, title: Source linked by the December 7 newsletter }
+  - { resource: https://x.com/SadAlbert10/status/2129588817938297146, title: Source linked by the December 7 newsletter }
+  - { resource: https://finance.yahoo.com/markets/stocks/articles/openai-cfo-annualized-ad-revenue-085450896.html, title: Source linked by the December 7 newsletter }
+  - { resource: https://x.com/Similarweb/status/2129567890663764332, title: Source linked by the December 7 newsletter }
+  - { resource: https://x.com/oguzerkan/status/2129461360023294144, title: Source linked by the December 7 newsletter }
+  - { resource: https://x.com/oguzerkan/status/2129258969172443502, title: Source linked by the December 7 newsletter }
+  - { resource: https://x.com/iruletheworldmo/status/2129600535699279895, title: Source linked by the December 7 newsletter }
 ---
 
 Ships [ChatGPT](/systems/chatgpt.md), the GPT-5 line and [Codex](/systems/codex.md). It enters the corpus with [ChatGPT as the most downloaded iOS app](/developments/2025-12-11-chatgpt-most-downloaded-ios.md). The recursive-self-improvement strand opens with its [Codex babysitting its own training runs](/developments/2025-12-15-codex-babysits-own-training.md), followed by [Altman confirming self-improving systems in production](/developments/2025-12-28-altman-self-improving-in-production.md) and by [GPT-5.3-Codex](/systems/gpt-5-3-codex.md), the model it described as [instrumental in creating itself](/developments/2026-02-06-gpt53-codex-creates-itself.md).

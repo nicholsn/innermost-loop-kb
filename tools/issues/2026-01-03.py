@@ -166,3 +166,24 @@ for _entity in SPEC['systems']:
     if _entity["id"] == 'optimus':
         _entity.setdefault("relatedTo", []).append('https://nicholsn.github.io/innermost-loop-kb/developments/2026-11-20-optimus')
         _entity.setdefault("sources", []).extend([{'resource': 'https://theinnermostloop.substack.com/p/welcome-to-november-20-2026', 'title': 'Welcome to November 20, 2026', 'author': 'human:alex-wissner-gross', 'last_modified': '2026-11-20'}, {'resource': 'https://x.com/SawyerMerritt/status/2123203402020835817', 'title': 'Source linked by the November 20 issue'}])
+
+# Source-supported December 7 reporting enriches entities owned by this spec.
+_dec07_updates = [('organizations',
+  'princeton',
+  {'relations': ['https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-court-opinions'],
+   'sources': [{'id': 'iml-2026-12-07',
+                'resource': 'https://theinnermostloop.substack.com/p/welcome-to-december-7-2026',
+                'title': 'Welcome to December 7, 2026',
+                'author': 'human:alex-wissner-gross',
+                'last_modified': '2026-12-07'},
+               {'resource': 'https://www.polarislab.org/#/blog/invisible-clerk',
+                'title': 'Source linked by the December 7 newsletter'}]})]
+for _collection, _id, _update in _dec07_updates:
+    for _entity in SPEC[_collection]:
+        if _entity['id'] == _id:
+            for _relation in _update['relations']:
+                if _relation not in _entity.setdefault('relatedTo', []):
+                    _entity['relatedTo'].append(_relation)
+            for _source in _update['sources']:
+                if _source not in _entity.setdefault('sources', []):
+                    _entity['sources'].append(_source)

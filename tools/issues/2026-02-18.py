@@ -292,3 +292,30 @@ for _collection, _id, _update in _dec06_updates:
             for _source in _update['sources']:
                 if _source not in _entity.setdefault('sources', []):
                     _entity['sources'].append(_source)
+
+# Source-supported December 7 reporting enriches entities owned by this spec.
+_dec07_updates = [('people',
+  'elon-musk',
+  {'relations': ['https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-starlink-bandwidth',
+                 'https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-airstream-talks',
+                 'https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-gpu-rents'],
+   'sources': [{'id': 'iml-2026-12-07',
+                'resource': 'https://theinnermostloop.substack.com/p/welcome-to-december-7-2026',
+                'title': 'Welcome to December 7, 2026',
+                'author': 'human:alex-wissner-gross',
+                'last_modified': '2026-12-07'},
+               {'resource': 'https://x.com/elonmusk/status/2129475318440464467',
+                'title': 'Source linked by the December 7 newsletter'},
+               {'resource': 'https://x.com/Airstream_Inc/status/2129312798861906299',
+                'title': 'Source linked by the December 7 newsletter'},
+               {'resource': 'https://x.com/elonmusk/status/2129718744012218491',
+                'title': 'Source linked by the December 7 newsletter'}]})]
+for _collection, _id, _update in _dec07_updates:
+    for _entity in SPEC[_collection]:
+        if _entity['id'] == _id:
+            for _relation in _update['relations']:
+                if _relation not in _entity.setdefault('relatedTo', []):
+                    _entity['relatedTo'].append(_relation)
+            for _source in _update['sources']:
+                if _source not in _entity.setdefault('sources', []):
+                    _entity['sources'].append(_source)

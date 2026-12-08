@@ -24,6 +24,9 @@ relatedTo:
   - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-mythos-bugs
   - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-ai-wellbeing
   - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-anthropic-index
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-crypto-pause
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-holiday-model-rumors
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-internal-cadence
 sources:
   - { id: iml-2025-12-11, resource: https://theinnermostloop.substack.com/p/welcome-to-december-11-2025, title: "Welcome to December 11, 2025", author: human:alex-wissner-gross, last_modified: "2025-12-11" }
   - { id: iml-2026-12-06, resource: https://theinnermostloop.substack.com/p/welcome-to-december-6-2026, title: "Welcome to December 6, 2026", author: human:alex-wissner-gross, last_modified: "2026-12-06" }
@@ -61,6 +64,10 @@ sources:
   - { resource: https://www.anthropic.com/research/finding-logic-bugs, title: Source linked by the December 6 newsletter }
   - { resource: https://www.anthropic.com/research/wellbeing-ai-use, title: Source linked by the December 6 newsletter }
   - { resource: https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html, title: Source linked by the December 6 newsletter }
+  - { id: iml-2026-12-07, resource: https://theinnermostloop.substack.com/p/welcome-to-december-7-2026, title: "Welcome to December 7, 2026", author: human:alex-wissner-gross, last_modified: "2026-12-07" }
+  - { resource: https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models, title: Source linked by the December 7 newsletter }
+  - { resource: https://x.com/iruletheworldmo/status/2129600535699279895, title: Source linked by the December 7 newsletter }
+  - { resource: https://x.com/deredleritt3r/status/2129589872000196772, title: Source linked by the December 7 newsletter }
 ---
 
 Frontier model developer behind [Claude](/systems/claude.md) and Claude Code. It enters the corpus with a [2%-per-month slope on SWE-bench Verified](/developments/2025-12-11-anthropic-swebench-trajectory.md). In the recursive-self-improvement strand it supplies the report that Claude Code's creator [had not opened an IDE in a month](/developments/2025-12-27-cherny-200-pull-requests.md), the confirmation that [effectively all of its product code is written by Claude](/developments/2026-02-08-100pct-of-product-code.md), and its alignment lead's statement that [recursive self-improvement is a present phenomenon](/developments/2026-03-16-rsi-is-a-present-phenomenon.md).

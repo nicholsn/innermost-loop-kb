@@ -221,3 +221,24 @@ Consent and neurosurgery, announced together.
          "evidences": ["politics-as-infrastructure", "legislating-the-shift"]},
     ],
 }
+
+# Source-supported December 7 reporting enriches entities owned by this spec.
+_dec07_updates = [('organizations',
+  'nyse',
+  {'relations': ['https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-market-hours'],
+   'sources': [{'id': 'iml-2026-12-07',
+                'resource': 'https://theinnermostloop.substack.com/p/welcome-to-december-7-2026',
+                'title': 'Welcome to December 7, 2026',
+                'author': 'human:alex-wissner-gross',
+                'last_modified': '2026-12-07'},
+               {'resource': 'https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html',
+                'title': 'Source linked by the December 7 newsletter'}]})]
+for _collection, _id, _update in _dec07_updates:
+    for _entity in SPEC[_collection]:
+        if _entity['id'] == _id:
+            for _relation in _update['relations']:
+                if _relation not in _entity.setdefault('relatedTo', []):
+                    _entity['relatedTo'].append(_relation)
+            for _source in _update['sources']:
+                if _source not in _entity.setdefault('sources', []):
+                    _entity['sources'].append(_source)
