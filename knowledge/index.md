@@ -22,19 +22,19 @@ trajectory rather than a pile of days.
 
 ## Coverage
 
-**261 of 261 issues** modelled, 2025-12-11 → 2026-12-06.
+**262 of 262 issues** modelled, 2025-12-11 → 2026-12-07.
 
 | | count |
 |---|---|
 | benchmarks | 88 |
-| developments | 4434 |
-| facilities | 48 |
+| developments | 4469 |
+| facilities | 50 |
 | hardware | 38 |
-| issues | 261 |
-| organizations | 1163 |
-| people | 167 |
+| issues | 262 |
+| organizations | 1167 |
+| people | 169 |
 | roles | 44 |
-| systems | 277 |
+| systems | 279 |
 | themes | 213 |
 
 ## Themes
@@ -255,6 +255,7 @@ trajectory rather than a pile of days.
 
 ## Issues
 
+* [Welcome to December 7, 2026](issues/2026-12-07.md) — Wissner-Gross frames accelerating research agents and anticipated model advances alongside cryptography controls, advertising economics, faster infrastructure delivery and changes to cognitive work.
 * [Welcome to December 6, 2026](issues/2026-12-06.md) — Wissner-Gross frames published loss curves and AI-assisted cryptography as signs of accelerating capability, alongside disputed security implications, pressure to pace models, and expansion of automation and compute.
 * [Welcome to November 27, 2026](issues/2026-11-27.md) — Wissner-Gross frames reported complexity-theory advances and broader model capabilities alongside contested AI governance, Nvidia leadership intervention, orbital compute and expanding automation.
 * [Welcome to November 23, 2026](issues/2026-11-23.md) — Wissner-Gross frames published capability curves and claimed mathematical breakthroughs as signs of accelerating AI progress, alongside infrastructure constraints, governance disputes and uneven social change.
@@ -274,5 +275,4 @@ trajectory rather than a pile of days.
 * [Welcome to October 12, 2026](issues/2026-10-12.md) — The author frames mathematicians’ rapid reactions to AI-generated results as a professional turning point, while contrasting post-training advances with research limitations and widening control over compute.
 * [Welcome to October 10, 2026](issues/2026-10-10.md) — The author connects reported progress toward recursive self-improvement with agent incidents, contested governance, changing labor and the capital required to sustain the frontier.
 * [Welcome to October 9, 2026](issues/2026-10-09.md) — The author frames a large release of AI mathematics manuscripts as a shift in discovery, amid disputes over verification, scientific credit and the economics of growing capability.
-* [Welcome to October 5, 2026](issues/2026-10-05.md) — The author frames the federal shift to super-intelligence terminology as a rebranding of the technological transition, while capability, infrastructure and governance continue to change.
-* … and 241 earlier issues
+* … and 242 earlier issues

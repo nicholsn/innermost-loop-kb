@@ -16,6 +16,7 @@ relatedTo:
   - https://nicholsn.github.io/innermost-loop-kb/developments/2026-11-17-fable
   - https://nicholsn.github.io/innermost-loop-kb/developments/2026-11-23-daisy
   - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-loss-curves
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-holiday-model-rumors
 sources:
   - { id: iml-2026-11-10, resource: https://theinnermostloop.substack.com/p/welcome-to-november-10-2026, title: "Welcome to November 10, 2026", author: human:alex-wissner-gross, last_modified: "2026-11-10" }
   - { resource: https://www.anthropic.com/claude-fable-and-mythos-5-2, title: Source linked by the November 10 issue }
@@ -30,6 +31,8 @@ sources:
   - { resource: https://x.com/dummerspast39/status/2128939669316583796, title: Source linked by the December 6 newsletter }
   - { resource: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html, title: Source linked by the December 6 newsletter }
   - { resource: https://x.com/dwarkesh_sp/status/2128167133951717675, title: Source linked by the December 6 newsletter }
+  - { id: iml-2026-12-07, resource: https://theinnermostloop.substack.com/p/welcome-to-december-7-2026, title: "Welcome to December 7, 2026", author: human:alex-wissner-gross, last_modified: "2026-12-07" }
+  - { resource: https://x.com/iruletheworldmo/status/2129600535699279895, title: Source linked by the December 7 newsletter }
 ---
 
 Public-facing Anthropic model with safeguards and reported benchmark-leading results. As described in the November 10 newsletter.

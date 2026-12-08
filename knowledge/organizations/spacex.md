@@ -12,6 +12,8 @@ relatedTo:
   - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-starmind-power
   - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-starlink-deorbit
   - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-tesla-spacex-merger
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-colossus-forecast
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-starlink-bandwidth
 sources:
   - { id: iml-2025-12-11, resource: https://theinnermostloop.substack.com/p/welcome-to-december-11-2025, title: "Welcome to December 11, 2025", author: human:alex-wissner-gross, last_modified: "2025-12-11" }
   - { resource: https://theinnermostloop.substack.com/p/welcome-to-october-5-2026, title: "Welcome to October 5, 2026", author: human:alex-wissner-gross, last_modified: "2026-10-05" }
@@ -23,6 +25,9 @@ sources:
   - { resource: https://x.com/starlink/status/2127899959060222013, title: Source linked by the December 6 newsletter }
   - { resource: https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html, title: Source linked by the December 6 newsletter }
   - { resource: https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e, title: Source linked by the December 6 newsletter }
+  - { id: iml-2026-12-07, resource: https://theinnermostloop.substack.com/p/welcome-to-december-7-2026, title: "Welcome to December 7, 2026", author: human:alex-wissner-gross, last_modified: "2026-12-07" }
+  - { resource: https://x.com/elonmusk/status/2129655971689472192, title: Source linked by the December 7 newsletter }
+  - { resource: https://x.com/elonmusk/status/2129475318440464467, title: Source linked by the December 7 newsletter }
 ---
 
 Operates Starlink. It enters the corpus with Musk's plan to [scale Starlink satellites past 100 kW for AI compute](/developments/2025-12-11-starlink-100kw-compute.md), followed two days later by [10,000 satellites by February](/developments/2025-12-13-starlink-10000-satellites.md); it later [files for a million satellites](/developments/2026-02-02-spacex-files-for-a-million-satellites.md) and [acquires xAI](/developments/2026-02-03-spacex-acquires-xai.md), which is how it enters the recursive-self-improvement strand: as parent of the lab whose Grok is reported [improving every few days](/developments/2026-05-17-models-improve-every-few-days.md).
