@@ -325,3 +325,33 @@ for _collection, _id, _update in _dec07_updates:
             for _source in _update['sources']:
                 if _source not in _entity.setdefault('sources', []):
                     _entity['sources'].append(_source)
+
+# Source-supported December 14 reporting enriches entities owned by this spec.
+_dec14_updates = [('organizations',
+  'nsa',
+  {'relations': ['https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-elliptic-attack',
+                 'https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-crypto-controls'],
+   'sources': [{'id': 'iml-2026-12-14',
+                'resource': 'https://theinnermostloop.substack.com/p/welcome-to-december-14-2026',
+                'title': 'Welcome to December 14, 2026',
+                'author': 'human:alex-wissner-gross',
+                'last_modified': '2026-12-14'},
+               {'resource': 'https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html',
+                'title': 'Source linked by the December 14 newsletter'},
+               {'resource': 'https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html',
+                'title': 'Source linked by the December 14 newsletter'},
+               {'resource': 'https://claude.com/changelog/cyber-safeguards-cryptanalysis',
+                'title': 'Source linked by the December 14 newsletter'},
+               {'resource': 'https://web.eecs.umich.edu/~paulgrub/essay.html',
+                'title': 'Source linked by the December 14 newsletter'},
+               {'resource': 'https://www.politico.com/news/2026/12/10/nsa-congress-briefings-ai-encryption-billions-01206043',
+                'title': 'Source linked by the December 14 newsletter'}]})]
+for _collection, _id, _update in _dec14_updates:
+    for _entity in SPEC[_collection]:
+        if _entity['id'] == _id:
+            for _relation in _update['relations']:
+                if _relation not in _entity.setdefault('relatedTo', []):
+                    _entity['relatedTo'].append(_relation)
+            for _source in _update['sources']:
+                if _source not in _entity.setdefault('sources', []):
+                    _entity['sources'].append(_source)

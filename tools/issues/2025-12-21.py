@@ -243,3 +243,24 @@ for _entity in SPEC['systems']:
     if _entity["id"] == 'antigravity':
         _entity.setdefault("relatedTo", []).append('https://nicholsn.github.io/innermost-loop-kb/developments/2026-11-17-courtade')
         _entity.setdefault("sources", []).extend([{'resource': 'https://theinnermostloop.substack.com/p/welcome-to-november-17-2026', 'title': 'Welcome to November 17, 2026', 'author': 'human:alex-wissner-gross', 'last_modified': '2026-11-17'}, {'resource': 'https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/', 'title': 'Source linked by the November 17 issue'}])
+
+# Source-supported December 14 reporting enriches entities owned by this spec.
+_dec14_updates = [('organizations',
+  'suno',
+  {'relations': ['https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-suno-labels'],
+   'sources': [{'id': 'iml-2026-12-14',
+                'resource': 'https://theinnermostloop.substack.com/p/welcome-to-december-14-2026',
+                'title': 'Welcome to December 14, 2026',
+                'author': 'human:alex-wissner-gross',
+                'last_modified': '2026-12-14'},
+               {'resource': 'https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/',
+                'title': 'Source linked by the December 14 newsletter'}]})]
+for _collection, _id, _update in _dec14_updates:
+    for _entity in SPEC[_collection]:
+        if _entity['id'] == _id:
+            for _relation in _update['relations']:
+                if _relation not in _entity.setdefault('relatedTo', []):
+                    _entity['relatedTo'].append(_relation)
+            for _source in _update['sources']:
+                if _source not in _entity.setdefault('sources', []):
+                    _entity['sources'].append(_source)

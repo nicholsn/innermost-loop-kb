@@ -389,3 +389,30 @@ for _entity in SPEC['systems']:
     if _entity["id"] == 'codex':
         _entity.setdefault('relatedTo', []).append('https://nicholsn.github.io/innermost-loop-kb/developments/2026-11-12-compiler')
         _entity.setdefault("sources", []).extend([{'resource': 'https://theinnermostloop.substack.com/p/welcome-to-november-12-2026', 'title': 'Welcome to November 12, 2026', 'author': 'human:alex-wissner-gross', 'last_modified': '2026-11-12'}, {'resource': 'https://x.com/charliermarsh/status/2119900423066669175', 'title': 'Source linked by the November 12 issue'}])
+
+# Source-supported December 14 reporting enriches entities owned by this spec.
+_dec14_updates = [('organizations',
+  'eli-lilly',
+  {'relations': ['https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-lilly-diabetes',
+                 'https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-retatrutide',
+                 'https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-lilly-scale'],
+   'sources': [{'id': 'iml-2026-12-14',
+                'resource': 'https://theinnermostloop.substack.com/p/welcome-to-december-14-2026',
+                'title': 'Welcome to December 14, 2026',
+                'author': 'human:alex-wissner-gross',
+                'last_modified': '2026-12-14'},
+               {'resource': 'https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html',
+                'title': 'Source linked by the December 14 newsletter'},
+               {'resource': 'https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html',
+                'title': 'Source linked by the December 14 newsletter'},
+               {'resource': 'https://x.com/m_goes_distance/status/2130361443048477087',
+                'title': 'Source linked by the December 14 newsletter'}]})]
+for _collection, _id, _update in _dec14_updates:
+    for _entity in SPEC[_collection]:
+        if _entity['id'] == _id:
+            for _relation in _update['relations']:
+                if _relation not in _entity.setdefault('relatedTo', []):
+                    _entity['relatedTo'].append(_relation)
+            for _source in _update['sources']:
+                if _source not in _entity.setdefault('sources', []):
+                    _entity['sources'].append(_source)

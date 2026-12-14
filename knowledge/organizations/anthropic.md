@@ -27,6 +27,18 @@ relatedTo:
   - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-crypto-pause
   - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-holiday-model-rumors
   - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-internal-cadence
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-anthropic-horizon
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-model7-math
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-anthropic-risk
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-pause-policy
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-pretraining-misalignment
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-anthropic-proofs
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-elliptic-attack
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-crypto-controls
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-biology-priority
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-token-share
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-staff-compounds
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-dwarf-planet
 sources:
   - { id: iml-2025-12-11, resource: https://theinnermostloop.substack.com/p/welcome-to-december-11-2025, title: "Welcome to December 11, 2025", author: human:alex-wissner-gross, last_modified: "2025-12-11" }
   - { id: iml-2026-12-06, resource: https://theinnermostloop.substack.com/p/welcome-to-december-6-2026, title: "Welcome to December 6, 2026", author: human:alex-wissner-gross, last_modified: "2026-12-06" }
@@ -68,6 +80,28 @@ sources:
   - { resource: https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models, title: Source linked by the December 7 newsletter }
   - { resource: https://x.com/iruletheworldmo/status/2129600535699279895, title: Source linked by the December 7 newsletter }
   - { resource: https://x.com/deredleritt3r/status/2129589872000196772, title: Source linked by the December 7 newsletter }
+  - { id: iml-2026-12-14, resource: https://theinnermostloop.substack.com/p/welcome-to-december-14-2026, title: "Welcome to December 14, 2026", author: human:alex-wissner-gross, last_modified: "2026-12-14" }
+  - { resource: https://www.anthropic.com/research/acceleration-in-ai-capabilities, title: Source linked by the December 14 newsletter }
+  - { resource: https://www.anthropic.com/research/working-papers/2026-04, title: Source linked by the December 14 newsletter }
+  - { resource: https://x.com/scaling01/status/2131205480785514786, title: Source linked by the December 14 newsletter }
+  - { resource: https://x.com/iterintellectus/status/2131374572574593386, title: Source linked by the December 14 newsletter }
+  - { resource: https://www.anthropic.com/news/risk-report-updates, title: Source linked by the December 14 newsletter }
+  - { resource: https://x.com/darioamodei/status/2129780817027379486, title: Source linked by the December 14 newsletter }
+  - { resource: https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens, title: Source linked by the December 14 newsletter }
+  - { resource: https://alignment.anthropic.com/2026/pretraining-misalignment/, title: Source linked by the December 14 newsletter }
+  - { resource: https://x.com/__alpoge__/status/2130080183470411888, title: Source linked by the December 14 newsletter }
+  - { resource: https://x.com/deedydas/status/2130094471672893810, title: Source linked by the December 14 newsletter }
+  - { resource: https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html, title: Source linked by the December 14 newsletter }
+  - { resource: https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html, title: Source linked by the December 14 newsletter }
+  - { resource: https://claude.com/changelog/cyber-safeguards-cryptanalysis, title: Source linked by the December 14 newsletter }
+  - { resource: https://web.eecs.umich.edu/~paulgrub/essay.html, title: Source linked by the December 14 newsletter }
+  - { resource: https://www.politico.com/news/2026/12/10/nsa-congress-briefings-ai-encryption-billions-01206043, title: Source linked by the December 14 newsletter }
+  - { resource: https://www.nature.com/articles/d41586-026-04061-4, title: Source linked by the December 14 newsletter }
+  - { resource: https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/, title: Source linked by the December 14 newsletter }
+  - { resource: https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b, title: Source linked by the December 14 newsletter }
+  - { resource: https://www.semafor.com/article/12/10/2026/cotton-moves-to-bolster-us-ai-models-over-chinese-competitors, title: Source linked by the December 14 newsletter }
+  - { resource: https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds, title: Source linked by the December 14 newsletter }
+  - { resource: https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data, title: Source linked by the December 14 newsletter }
 ---
 
 Frontier model developer behind [Claude](/systems/claude.md) and Claude Code. It enters the corpus with a [2%-per-month slope on SWE-bench Verified](/developments/2025-12-11-anthropic-swebench-trajectory.md). In the recursive-self-improvement strand it supplies the report that Claude Code's creator [had not opened an IDE in a month](/developments/2025-12-27-cherny-200-pull-requests.md), the confirmation that [effectively all of its product code is written by Claude](/developments/2026-02-08-100pct-of-product-code.md), and its alignment lead's statement that [recursive self-improvement is a present phenomenon](/developments/2026-03-16-rsi-is-a-present-phenomenon.md).

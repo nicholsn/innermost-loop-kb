@@ -22,19 +22,19 @@ trajectory rather than a pile of days.
 
 ## Coverage
 
-**262 of 262 issues** modelled, 2025-12-11 → 2026-12-07.
+**263 of 263 issues** modelled, 2025-12-11 → 2026-12-14.
 
 | | count |
 |---|---|
 | benchmarks | 88 |
-| developments | 4469 |
-| facilities | 50 |
+| developments | 4570 |
+| facilities | 51 |
 | hardware | 38 |
-| issues | 262 |
-| organizations | 1167 |
+| issues | 263 |
+| organizations | 1170 |
 | people | 169 |
-| roles | 44 |
-| systems | 279 |
+| roles | 45 |
+| systems | 287 |
 | themes | 213 |
 
 ## Themes
@@ -255,6 +255,7 @@ trajectory rather than a pile of days.
 
 ## Issues
 
+* [Welcome to December 14, 2026](issues/2026-12-14.md) — Wissner-Gross frames lower frontier-model costs alongside recursive-improvement forecasts, disputed mathematical and cryptographic advances, biological research, and tighter control of compute.
 * [Welcome to December 7, 2026](issues/2026-12-07.md) — Wissner-Gross frames accelerating research agents and anticipated model advances alongside cryptography controls, advertising economics, faster infrastructure delivery and changes to cognitive work.
 * [Welcome to December 6, 2026](issues/2026-12-06.md) — Wissner-Gross frames published loss curves and AI-assisted cryptography as signs of accelerating capability, alongside disputed security implications, pressure to pace models, and expansion of automation and compute.
 * [Welcome to November 27, 2026](issues/2026-11-27.md) — Wissner-Gross frames reported complexity-theory advances and broader model capabilities alongside contested AI governance, Nvidia leadership intervention, orbital compute and expanding automation.
@@ -274,5 +275,4 @@ trajectory rather than a pile of days.
 * [Welcome to October 13, 2026](issues/2026-10-13.md) — The author frames persistent personal AI as a new interface, while following self-replication, contested oversight, capital and memory constraints, uneven labor effects and possible longevity gains.
 * [Welcome to October 12, 2026](issues/2026-10-12.md) — The author frames mathematicians’ rapid reactions to AI-generated results as a professional turning point, while contrasting post-training advances with research limitations and widening control over compute.
 * [Welcome to October 10, 2026](issues/2026-10-10.md) — The author connects reported progress toward recursive self-improvement with agent incidents, contested governance, changing labor and the capital required to sustain the frontier.
-* [Welcome to October 9, 2026](issues/2026-10-09.md) — The author frames a large release of AI mathematics manuscripts as a shift in discovery, amid disputes over verification, scientific credit and the economics of growing capability.
-* … and 242 earlier issues
+* … and 243 earlier issues

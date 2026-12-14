@@ -19,6 +19,7 @@ relatedTo:
   - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-training-compute
   - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-lattice-papers
   - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-riemann-prize
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-dwarf-planet
 sources:
   - { id: iml-2025-12-12, resource: https://theinnermostloop.substack.com/p/welcome-to-december-12-2025, title: "Welcome to December 12, 2025", author: human:alex-wissner-gross, last_modified: "2025-12-12" }
   - { resource: https://theinnermostloop.substack.com/p/welcome-to-november-12-2026, title: "Welcome to November 12, 2026", author: human:alex-wissner-gross, last_modified: "2026-11-12" }
@@ -43,6 +44,8 @@ sources:
   - { resource: https://x.com/kaepora/status/2127356379153211694, title: Source linked by the December 6 newsletter }
   - { resource: https://www.reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30/, title: Source linked by the December 6 newsletter }
   - { resource: https://www.bbc.com/news/articles/c6wy0pe2g1jdo, title: Source linked by the December 6 newsletter }
+  - { id: iml-2026-12-14, resource: https://theinnermostloop.substack.com/p/welcome-to-december-14-2026, title: "Welcome to December 14, 2026", author: human:alex-wissner-gross, last_modified: "2026-12-14" }
+  - { resource: https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data, title: Source linked by the December 14 newsletter }
 ---
 
 Claude is Anthropic's model family, served at [claude.ai](https://claude.ai/) and, for software work, through [Claude Code](/systems/claude-code.md). It enters the corpus in the [spiky-frontier comparison](/developments/2025-12-12-spiky-frontier-gaps.md) as the leader on creative writing, but its recurring role is as the model that builds models: Karpathy [handed it his nanochat optimization loop](/developments/2025-12-29-karpathy-claude-runs-nanochat.md), Anthropic's chief product officer said it writes [effectively 100% of the company's product code](/developments/2026-02-08-100pct-of-product-code.md), and by March it wrote 70–90% of the code behind future Anthropic models, the basis of the claim that [recursive self-improvement is already happening](/developments/2026-03-16-rsi-is-a-present-phenomenon.md).

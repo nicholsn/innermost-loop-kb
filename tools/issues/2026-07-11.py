@@ -140,3 +140,27 @@ The magic you can rent lags the magic in the vault.
          "supersedes": [B + "developments/2026-07-10-a-million-satellite-inference-swarm"]},
     ],
 }
+
+# Source-supported December 14 reporting enriches entities owned by this spec.
+_dec14_updates = [('organizations',
+  'malaysia',
+  {'relations': ['https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-malaysia-ai',
+                 'https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-mh370-search'],
+   'sources': [{'id': 'iml-2026-12-14',
+                'resource': 'https://theinnermostloop.substack.com/p/welcome-to-december-14-2026',
+                'title': 'Welcome to December 14, 2026',
+                'author': 'human:alex-wissner-gross',
+                'last_modified': '2026-12-14'},
+               {'resource': 'https://www.bloomberg.com/news/articles/2026-12-09/malaysia-said-to-grant-us-request-on-ai-project-to-counter-china',
+                'title': 'Source linked by the December 14 newsletter'},
+               {'resource': 'https://www.cnn.com/2026/12/07/asia/search-for-flight-mh370-resumes-intl-hnk',
+                'title': 'Source linked by the December 14 newsletter'}]})]
+for _collection, _id, _update in _dec14_updates:
+    for _entity in SPEC[_collection]:
+        if _entity['id'] == _id:
+            for _relation in _update['relations']:
+                if _relation not in _entity.setdefault('relatedTo', []):
+                    _entity['relatedTo'].append(_relation)
+            for _source in _update['sources']:
+                if _source not in _entity.setdefault('sources', []):
+                    _entity['sources'].append(_source)
