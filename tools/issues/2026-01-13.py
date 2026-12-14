@@ -294,3 +294,34 @@ for _collection, _id, _update in _dec06_updates:
             for _source in _update['sources']:
                 if _source not in _entity.setdefault('sources', []):
                     _entity['sources'].append(_source)
+
+# Source-supported December 14 reporting enriches entities owned by this spec.
+_dec14_updates = [('people',
+  'dario-amodei',
+  {'relations': ['https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-amodei-horse',
+                 'https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-pause-policy',
+                 'https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-biology-priority'],
+   'sources': [{'id': 'iml-2026-12-14',
+                'resource': 'https://theinnermostloop.substack.com/p/welcome-to-december-14-2026',
+                'title': 'Welcome to December 14, 2026',
+                'author': 'human:alex-wissner-gross',
+                'last_modified': '2026-12-14'},
+               {'resource': 'https://www.gadgetreview.com/ai-billionaire-dario-amodei-consults-reads-his-horses-facial-expressions-to-make-major-decisions',
+                'title': 'Source linked by the December 14 newsletter'},
+               {'resource': 'https://x.com/darioamodei/status/2129780817027379486',
+                'title': 'Source linked by the December 14 newsletter'},
+               {'resource': 'https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens',
+                'title': 'Source linked by the December 14 newsletter'},
+               {'resource': 'https://www.nature.com/articles/d41586-026-04061-4',
+                'title': 'Source linked by the December 14 newsletter'},
+               {'resource': 'https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/',
+                'title': 'Source linked by the December 14 newsletter'}]})]
+for _collection, _id, _update in _dec14_updates:
+    for _entity in SPEC[_collection]:
+        if _entity['id'] == _id:
+            for _relation in _update['relations']:
+                if _relation not in _entity.setdefault('relatedTo', []):
+                    _entity['relatedTo'].append(_relation)
+            for _source in _update['sources']:
+                if _source not in _entity.setdefault('sources', []):
+                    _entity['sources'].append(_source)

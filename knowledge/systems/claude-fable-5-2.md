@@ -17,6 +17,7 @@ relatedTo:
   - https://nicholsn.github.io/innermost-loop-kb/developments/2026-11-23-daisy
   - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-06-loss-curves
   - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-holiday-model-rumors
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-astra-release
 sources:
   - { id: iml-2026-11-10, resource: https://theinnermostloop.substack.com/p/welcome-to-november-10-2026, title: "Welcome to November 10, 2026", author: human:alex-wissner-gross, last_modified: "2026-11-10" }
   - { resource: https://www.anthropic.com/claude-fable-and-mythos-5-2, title: Source linked by the November 10 issue }
@@ -33,6 +34,11 @@ sources:
   - { resource: https://x.com/dwarkesh_sp/status/2128167133951717675, title: Source linked by the December 6 newsletter }
   - { id: iml-2026-12-07, resource: https://theinnermostloop.substack.com/p/welcome-to-december-7-2026, title: "Welcome to December 7, 2026", author: human:alex-wissner-gross, last_modified: "2026-12-07" }
   - { resource: https://x.com/iruletheworldmo/status/2129600535699279895, title: Source linked by the December 7 newsletter }
+  - { id: iml-2026-12-14, resource: https://theinnermostloop.substack.com/p/welcome-to-december-14-2026, title: "Welcome to December 14, 2026", author: human:alex-wissner-gross, last_modified: "2026-12-14" }
+  - { resource: https://openai.com/index/introducing-gpt-6-3-astra/, title: Source linked by the December 14 newsletter }
+  - { resource: https://x.com/sama/status/2131470192236515461, title: Source linked by the December 14 newsletter }
+  - { resource: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence, title: Source linked by the December 14 newsletter }
+  - { resource: https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/, title: Source linked by the December 14 newsletter }
 ---
 
 Public-facing Anthropic model with safeguards and reported benchmark-leading results. As described in the November 10 newsletter.

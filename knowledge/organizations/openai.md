@@ -35,6 +35,24 @@ relatedTo:
   - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-ad-forecast
   - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-free-user-monetization
   - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-07-holiday-model-rumors
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-astra-release
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-astra-apps
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-astra-radiology
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-astra-robotics
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-openai-finances
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-gpt5-retirement
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-update-awareness
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-control-room
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-openai-proofs
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-chatgpt-stroke
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-token-share
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-shanghai-unit
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-mazda-design
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-agent-calls
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-shared-memory
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-iphone-app
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-brockman-role
+  - https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-query-energy
 sources:
   - { id: iml-2025-12-11, resource: https://theinnermostloop.substack.com/p/welcome-to-december-11-2025, title: "Welcome to December 11, 2025", author: human:alex-wissner-gross, last_modified: "2025-12-11" }
   - { id: iml-2026-12-06, resource: https://theinnermostloop.substack.com/p/welcome-to-december-6-2026, title: "Welcome to December 6, 2026", author: human:alex-wissner-gross, last_modified: "2026-12-06" }
@@ -73,6 +91,34 @@ sources:
   - { resource: https://x.com/oguzerkan/status/2129461360023294144, title: Source linked by the December 7 newsletter }
   - { resource: https://x.com/oguzerkan/status/2129258969172443502, title: Source linked by the December 7 newsletter }
   - { resource: https://x.com/iruletheworldmo/status/2129600535699279895, title: Source linked by the December 7 newsletter }
+  - { id: iml-2026-12-14, resource: https://theinnermostloop.substack.com/p/welcome-to-december-14-2026, title: "Welcome to December 14, 2026", author: human:alex-wissner-gross, last_modified: "2026-12-14" }
+  - { resource: https://openai.com/index/introducing-gpt-6-3-astra/, title: Source linked by the December 14 newsletter }
+  - { resource: https://x.com/sama/status/2131470192236515461, title: Source linked by the December 14 newsletter }
+  - { resource: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence, title: Source linked by the December 14 newsletter }
+  - { resource: https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/, title: Source linked by the December 14 newsletter }
+  - { resource: https://x.com/mark_k/status/2131791576095437265, title: Source linked by the December 14 newsletter }
+  - { resource: https://x.com/mattshumer_/status/2131474253505573013, title: Source linked by the December 14 newsletter }
+  - { resource: https://x.com/elietoubiana/status/2131530157823594789, title: Source linked by the December 14 newsletter }
+  - { resource: https://x.com/artificialanlys/status/2131542968603668871, title: Source linked by the December 14 newsletter }
+  - { resource: https://x.com/borismpower/status/2131549671390941276, title: Source linked by the December 14 newsletter }
+  - { resource: https://x.com/npew/status/2131617433639436507, title: Source linked by the December 14 newsletter }
+  - { resource: https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98, title: Source linked by the December 14 newsletter }
+  - { resource: https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12, title: Source linked by the December 14 newsletter }
+  - { resource: https://x.com/aidigest_/status/2131191266436403335, title: Source linked by the December 14 newsletter }
+  - { resource: https://openai.com/safety-alignment/update-aware-reasoning/, title: Source linked by the December 14 newsletter }
+  - { resource: https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html, title: Source linked by the December 14 newsletter }
+  - { resource: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf, title: Source linked by the December 14 newsletter }
+  - { resource: https://www.nature.com/articles/d41586-026-03994-0, title: Source linked by the December 14 newsletter }
+  - { resource: https://www.bbc.com/news/articles/ckpdw3zzvg26o, title: Source linked by the December 14 newsletter }
+  - { resource: https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b, title: Source linked by the December 14 newsletter }
+  - { resource: https://www.semafor.com/article/12/10/2026/cotton-moves-to-bolster-us-ai-models-over-chinese-competitors, title: Source linked by the December 14 newsletter }
+  - { resource: https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/, title: Source linked by the December 14 newsletter }
+  - { resource: https://openai.com/index/mazda-openai-automotive-design-astra/, title: Source linked by the December 14 newsletter }
+  - { resource: https://www.bloomberg.com/news/articles/2026-12-09/openai-is-testing-ability-for-ai-tool-to-make-outbound-calls, title: Source linked by the December 14 newsletter }
+  - { resource: https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful, title: Source linked by the December 14 newsletter }
+  - { resource: https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/, title: Source linked by the December 14 newsletter }
+  - { resource: https://www.ft.com/content/e75dabaf-1e94-41b7-8d85-8e10d5e69cf8, title: Source linked by the December 14 newsletter }
+  - { resource: https://openai.com/index/how-much-water-and-electricity-does-ai-use/, title: Source linked by the December 14 newsletter }
 ---
 
 Ships [ChatGPT](/systems/chatgpt.md), the GPT-5 line and [Codex](/systems/codex.md). It enters the corpus with [ChatGPT as the most downloaded iOS app](/developments/2025-12-11-chatgpt-most-downloaded-ios.md). The recursive-self-improvement strand opens with its [Codex babysitting its own training runs](/developments/2025-12-15-codex-babysits-own-training.md), followed by [Altman confirming self-improving systems in production](/developments/2025-12-28-altman-self-improving-in-production.md) and by [GPT-5.3-Codex](/systems/gpt-5-3-codex.md), the model it described as [instrumental in creating itself](/developments/2026-02-06-gpt53-codex-creates-itself.md).

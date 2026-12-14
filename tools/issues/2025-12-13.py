@@ -391,3 +391,48 @@ for _collection, _id, _update in _dec07_updates:
             for _source in _update['sources']:
                 if _source not in _entity.setdefault('sources', []):
                     _entity['sources'].append(_source)
+
+# Source-supported December 14 reporting enriches entities owned by this spec.
+_dec14_updates = [('organizations',
+  'china',
+  {'relations': ['https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-chip-routing',
+                 'https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-cia-labs',
+                 'https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-data-vendors',
+                 'https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-plasma-duration',
+                 'https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-china-oil',
+                 'https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-soldier-robot',
+                 'https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-interceptor'],
+   'sources': [{'id': 'iml-2026-12-14',
+                'resource': 'https://theinnermostloop.substack.com/p/welcome-to-december-14-2026',
+                'title': 'Welcome to December 14, 2026',
+                'author': 'human:alex-wissner-gross',
+                'last_modified': '2026-12-14'},
+               {'resource': 'https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0',
+                'title': 'Source linked by the December 14 newsletter'},
+               {'resource': 'https://www.wsj.com/tech/chinese-tech-is-trying-to-access-nvidia-chips-in-america-to-skirt-export-controls-35d8e404',
+                'title': 'Source linked by the December 14 newsletter'},
+               {'resource': 'https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/',
+                'title': 'Source linked by the December 14 newsletter'},
+               {'resource': 'https://www.scmp.com/news/china/diplomacy/article/3377451/china-expresses-serious-concern-over-reports-cia-sharing-intelligence-ai-firms',
+                'title': 'Source linked by the December 14 newsletter'},
+               {'resource': 'https://www.economist.com/business/2026/12/10/china-may-have-found-a-new-way-to-steal-american-ai',
+                'title': 'Source linked by the December 14 newsletter'},
+               {'resource': 'https://gizmodo.com/it-took-10534-tries-but-a-chinese-fusion-reactor-just-kept-plasma-stable-for-3-hours-2000851001',
+                'title': 'Source linked by the December 14 newsletter'},
+               {'resource': 'https://www.reuters.com/business/energy/sharp-decline-chinas-oil-consumption-cements-last-year-demand-peak-think-tank-2026-12-11/',
+                'title': 'Source linked by the December 14 newsletter'},
+               {'resource': 'https://www.reuters.com/world/china/humanoid-robot-soldier-wows-china-air-show-combat-use-may-be-years-away-2026-12-10/',
+                'title': 'Source linked by the December 14 newsletter'},
+               {'resource': 'https://www.nytimes.com/2026/12/08/us/politics/china-attack-satellite-space.html',
+                'title': 'Source linked by the December 14 newsletter'},
+               {'resource': 'https://x.com/DoWCTO/status/2130007450346819912',
+                'title': 'Source linked by the December 14 newsletter'}]})]
+for _collection, _id, _update in _dec14_updates:
+    for _entity in SPEC[_collection]:
+        if _entity['id'] == _id:
+            for _relation in _update['relations']:
+                if _relation not in _entity.setdefault('relatedTo', []):
+                    _entity['relatedTo'].append(_relation)
+            for _source in _update['sources']:
+                if _source not in _entity.setdefault('sources', []):
+                    _entity['sources'].append(_source)

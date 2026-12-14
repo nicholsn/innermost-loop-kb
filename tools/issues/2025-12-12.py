@@ -546,3 +546,59 @@ for _collection, _id, _update in _dec07_updates:
             for _source in _update['sources']:
                 if _source not in _entity.setdefault('sources', []):
                     _entity['sources'].append(_source)
+
+# Source-supported December 14 reporting enriches entities owned by this spec.
+_dec14_updates = [('organizations',
+  'white-house',
+  {'relations': ['https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-quantum-policy',
+                 'https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-safety-institute'],
+   'sources': [{'id': 'iml-2026-12-14',
+                'resource': 'https://theinnermostloop.substack.com/p/welcome-to-december-14-2026',
+                'title': 'Welcome to December 14, 2026',
+                'author': 'human:alex-wissner-gross',
+                'last_modified': '2026-12-14'},
+               {'resource': 'https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing',
+                'title': 'Source linked by the December 14 newsletter'},
+               {'resource': 'https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/',
+                'title': 'Source linked by the December 14 newsletter'},
+               {'resource': 'https://www.politico.com/news/2026/12/11/white-house-weighs-ai-safety-01207240',
+                'title': 'Source linked by the December 14 newsletter'}]}),
+ ('organizations',
+  'broadcom',
+  {'relations': ['https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-broadcom-sales'],
+   'sources': [{'id': 'iml-2026-12-14',
+                'resource': 'https://theinnermostloop.substack.com/p/welcome-to-december-14-2026',
+                'title': 'Welcome to December 14, 2026',
+                'author': 'human:alex-wissner-gross',
+                'last_modified': '2026-12-14'},
+               {'resource': 'https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html',
+                'title': 'Source linked by the December 14 newsletter'}]}),
+ ('organizations',
+  'rivian',
+  {'relations': ['https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-rivian-robotaxi'],
+   'sources': [{'id': 'iml-2026-12-14',
+                'resource': 'https://theinnermostloop.substack.com/p/welcome-to-december-14-2026',
+                'title': 'Welcome to December 14, 2026',
+                'author': 'human:alex-wissner-gross',
+                'last_modified': '2026-12-14'},
+               {'resource': 'https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv',
+                'title': 'Source linked by the December 14 newsletter'}]}),
+ ('systems',
+  'claude',
+  {'relations': ['https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-dwarf-planet'],
+   'sources': [{'id': 'iml-2026-12-14',
+                'resource': 'https://theinnermostloop.substack.com/p/welcome-to-december-14-2026',
+                'title': 'Welcome to December 14, 2026',
+                'author': 'human:alex-wissner-gross',
+                'last_modified': '2026-12-14'},
+               {'resource': 'https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data',
+                'title': 'Source linked by the December 14 newsletter'}]})]
+for _collection, _id, _update in _dec14_updates:
+    for _entity in SPEC[_collection]:
+        if _entity['id'] == _id:
+            for _relation in _update['relations']:
+                if _relation not in _entity.setdefault('relatedTo', []):
+                    _entity['relatedTo'].append(_relation)
+            for _source in _update['sources']:
+                if _source not in _entity.setdefault('sources', []):
+                    _entity['sources'].append(_source)

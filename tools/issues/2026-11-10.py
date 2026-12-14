@@ -1252,3 +1252,30 @@ for _collection, _id, _update in _dec07_updates:
             for _source in _update['sources']:
                 if _source not in _entity.setdefault('sources', []):
                     _entity['sources'].append(_source)
+
+# Source-supported December 14 reporting enriches entities owned by this spec.
+_dec14_updates = [('systems',
+  'claude-fable-5-2',
+  {'relations': ['https://nicholsn.github.io/innermost-loop-kb/developments/2026-12-14-astra-release'],
+   'sources': [{'id': 'iml-2026-12-14',
+                'resource': 'https://theinnermostloop.substack.com/p/welcome-to-december-14-2026',
+                'title': 'Welcome to December 14, 2026',
+                'author': 'human:alex-wissner-gross',
+                'last_modified': '2026-12-14'},
+               {'resource': 'https://openai.com/index/introducing-gpt-6-3-astra/',
+                'title': 'Source linked by the December 14 newsletter'},
+               {'resource': 'https://x.com/sama/status/2131470192236515461',
+                'title': 'Source linked by the December 14 newsletter'},
+               {'resource': 'https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence',
+                'title': 'Source linked by the December 14 newsletter'},
+               {'resource': 'https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/',
+                'title': 'Source linked by the December 14 newsletter'}]})]
+for _collection, _id, _update in _dec14_updates:
+    for _entity in SPEC[_collection]:
+        if _entity['id'] == _id:
+            for _relation in _update['relations']:
+                if _relation not in _entity.setdefault('relatedTo', []):
+                    _entity['relatedTo'].append(_relation)
+            for _source in _update['sources']:
+                if _source not in _entity.setdefault('sources', []):
+                    _entity['sources'].append(_source)
